@@ -1,0 +1,36 @@
+var projectsData = [
+  {
+    id: 1,
+    title: "Examination System",
+    description: "Architected a robust examination backend featuring 63 Stored Procedures and 26 SQL Views for high-performance reporting, data integrity, and scalable exam management.",
+    image: "assets/Examination_System (1).jpg",
+    imageWidth: 700,
+    imageHeight: 394,
+    gitHubLink: "https://github.com/alyaayahia",
+    liveDemoLink: "#",
+    tags: ["C#", "OOP", "SQL Server", "GitHub"],
+  },
+  {
+    id: 2,
+    title: "DEPI Smart Freelance Platform",
+    description: "A robust freelance marketplace backend using .NET 8, Clean Architecture, and Domain-Driven Design. Features JWT authentication and role-based access control.",
+    image: "assets/Freelance.jpg",
+    imageWidth: 700,
+    imageHeight: 394,
+    gitHubLink: "https://github.com/alyaayahia",
+    liveDemoLink: "#",
+    tags: [".NET 8", "Clean Architecture", "JWT", "GitHub"],
+  },
+  {
+    id: 3,
+    imageWidth: 700,
+    imageHeight: 394,
+    title: "LibrarySystem",
+    description: "A comprehensive library management system backend built with C# and .NET. Features book borrowing, returns, and fine tracking with clean architecture and SQL Server.",
+    image: "assets/library-system.png",
+    gitHubLink: "https://github.com/alyaayahia/LibrarySystem",
+    liveDemoLink: "#",
+    tags: ["C#", ".NET", "SQL Server", "Entity Framework Core", "Clean Architecture", "GitHub"],
+  },
+  
+];

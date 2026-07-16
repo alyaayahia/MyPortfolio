@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Alyaa logo mark</title>
+  <desc id="desc">Square transparent logo mark with rounded coding brackets and a stylized A slash.</desc>
+  <defs>
+    <linearGradient id="markGradient" x1="42" y1="42" x2="196" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <filter id="markGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.39 0 0 0 0 0.40 0 0 0 0 0.95 0 0 0 0.42 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g fill="none" stroke="url(#markGradient)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" filter="url(#markGlow)">
+    <path d="M82 72 45 120l37 48"/>
+    <path d="M158 72l37 48-37 48"/>
+    <path d="M101 164 132 76l32 88"/>
+    <path d="M115 128h33"/>
+  </g>
+</svg>

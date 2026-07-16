@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alyaa Yahia Salah — ASP.NET Backend Developer crafting scalable APIs with Clean Architecture." />
+  <meta name="author" content="Alyaa Yahia Salah" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Alyaa Yahia Salah | ASP.NET Backend Developer</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Alyaa Yahia Salah | ASP.NET Backend Developer" />
+  <meta property="og:description" content="ASP.NET Backend Developer crafting scalable APIs with Clean Architecture." />
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="wave-overlay" id="waveOverlay" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Alyaa home">
+        <span class="nav__logo-mark" aria-hidden="true">/</span>
+        <span class="nav__logo-text">Alyaa</span>
+      </a>
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="#home"       data-section="home">Home</a></li>
+        <li><a href="#about"      data-section="about">About</a></li>
+        <li><a href="#skills"     data-section="skills">Skills</a></li>
+        <li><a href="#experience" data-section="experience">Experience</a></li>
+        <li><a href="#projects"   data-section="projects">Projects</a></li>
+        <li><a href="#contact"    data-section="contact">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle colour theme">
+          <span class="icon-dark" aria-hidden="true">🌙</span>
+          <span class="icon-light" aria-hidden="true">☀️</span>
+        </button>
+        <button class="nav__hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true"></div>
+
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="container">
+        <div class="hero__layout">
+
+          <!-- LEFT: Info -->
+          <div class="hero__left reveal">
+            <div class="hero__badge">
+              <span class="hero__badge-dot"></span> Available for new roles
+            </div>
+
+            <h1 class="hero__name">
+              Alyaa <span class="highlight">Yahia Salah</span>
+            </h1>
+
+            <p class="hero__title">
+              &gt; ASP.NET Backend Developer
+            </p>
+
+            <p class="hero__subtext">
+              Crafting scalable, high-performance APIs with C#, .NET 8, and Clean Architecture. Expert in SQL Server and SOLID design.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#projects" class="btn btn--primary">
+                <i class="fa-solid fa-layer-group"></i> View Projects
+              </a>
+              <a href="#contact" class="btn btn--ghost">
+                <i class="fa-solid fa-paper-plane"></i> Contact
+              </a>
+              <button class="btn btn--ghost copy-email-btn" data-email="ayahia998@gmail.com">
+                <i class="fa-solid fa-copy"></i> Copy Email
+              </button>
+            </div>
+
+            <div class="hero__social-links">
+              <a href="https://linkedin.com/in/alyaa-yahia" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+              </a>
+              <a href="https://github.com/alyaayahia" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <strong>Clean</strong>
+                <span>Architecture</span>
+              </div>
+              <div class="hero__stat">
+                <strong>APIs</strong>
+                <span>ASP.NET Core</span>
+              </div>
+              <div class="hero__stat">
+                <strong>SQL</strong>
+                <span>Performance mindset</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Profile Card -->
+          <div class="hero__right reveal">
+            <div class="hero__profile-card">
+              <div class="hero__profile-img">
+                <img src="assets/personal_image.jpg" alt="Alyaa Yahia Salah" />
+              </div>
+              <div class="hero__profile-info">
+                <h3>Alyaa Yahia Salah</h3>
+                <p>ASP.NET Backend Developer</p>
+              </div>
+            </div>
+
+            <div class="hero__badges-card">
+              <div class="hero__quality-badges">
+                <span class="hero__quality-badge">
+                  <i class="fa-solid fa-shield-halved"></i> Reliable
+                </span>
+                <span class="hero__quality-badge">
+                  <i class="fa-solid fa-bolt"></i> Performant
+                </span>
+                <span class="hero__quality-badge">
+                  <i class="fa-solid fa-cubes"></i> Maintainable
+                </span>
+              </div>
+              <p class="hero__quality-desc">
+                Clean backend delivery, clear structure, and production-ready practices.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about reveal" id="about">
+      <div class="container">
+        <p class="section__eyebrow">01 / Who I Am</p>
+        <h2 class="section__title">About Me</h2>
+        <div class="section__divider"></div>
+        
+        <div class="about__grid">
+          <div class="about__text">
+            <p>
+              I am an <strong>ASP.NET Backend Developer</strong> based in Cairo, Egypt. I specialize in building scalable, 
+              robust architectures using .NET 8, Clean Architecture, and Domain-Driven Design (DDD).
+            </p>
+            <p>
+              My focus is on writing clean, maintainable code and optimizing database performance. 
+              I am passionate about turning complex requirements into efficient digital solutions.
+            </p>
+            <div class="about__edu">
+              <i class="fas fa-graduation-cap about__edu-icon accent"></i>
+              <div>
+                <strong>B.Sc. Computer Science</strong>
+                <p>Ain Shams University</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__cards">
+            <div class="stat-card">
+              <i class="fas fa-code stat-card__icon accent"></i>
+              <strong>Clean Code</strong>
+              <p>Adhering to SOLID principles and patterns for long-term maintainability.</p>
+            </div>
+            <div class="stat-card">
+              <i class="fas fa-database stat-card__icon accent-cyan"></i>
+              <strong>Performance</strong>
+              <p>Expertise in SQL Server optimization and EF Core query performance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="section__eyebrow reveal">02 / stack</p>
+        <h2 class="section__title reveal">Technical Skills</h2>
+        <div class="section__divider reveal"></div>
+
+        <div class="skills__grid" role="list">
+          <article class="skill-category reveal" style="--i:0">
+            <div class="skill-category__head">
+              <span class="skill-category__icon"><i class="fa-solid fa-server"></i></span>
+              <h3>Core Backend</h3>
+            </div>
+            <ul class="skill-category__items">
+              <li>ASP.NET Core / .NET 8</li>
+              <li>C# Language Expert</li>
+              <li>RESTful API Design</li>
+              <li>SignalR Real-time</li>
+            </ul>
+          </article>
+
+          <article class="skill-category reveal" style="--i:1">
+            <div class="skill-category__head">
+              <span class="skill-category__icon"><i class="fa-solid fa-database"></i></span>
+              <h3>Data &amp; Persistence</h3>
+            </div>
+            <ul class="skill-category__items">
+              <li>MS SQL Server</li>
+              <li>Entity Framework Core</li>
+              <li>Stored Procedures</li>
+              <li>LINQ &amp; Query Opt.</li>
+            </ul>
+          </article>
+
+          <article class="skill-category reveal" style="--i:2">
+            <div class="skill-category__head">
+              <span class="skill-category__icon"><i class="fa-solid fa-shield-halved"></i></span>
+              <h3>Architecture</h3>
+            </div>
+            <ul class="skill-category__items">
+              <li>Clean Architecture</li>
+              <li>SOLID Principles</li>
+              <li>JWT / OAuth2 Security</li>
+              <li>Dependency Injection</li>
+            </ul>
+          </article>
+
+          <article class="skill-category reveal" style="--i:3">
+            <div class="skill-category__head">
+              <span class="skill-category__icon"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+              <h3>Tools &amp; Frontend</h3>
+            </div>
+            <ul class="skill-category__items">
+              <li>Git / GitHub / CI/CD</li>
+              <li>Docker Containerization</li>
+              <li>Angular 17+ Basics</li>
+              <li>Tailwind / Bootstrap</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="section__eyebrow reveal">03 / My Journey</p>
+        <h2 class="section__title reveal">Experience &amp; Education</h2>
+        <div class="section__divider reveal"></div>
+        <ul class="timeline" role="list">
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <span class="timeline__type timeline__type--work">Work</span>
+              <h3>ASP.NET Backend Developer</h3>
+              <p class="timeline__org">Egypt Digital Pioneers Initiative (DEPI)</p>
+              <p>Developing robust backend solutions with .NET 8 and Clean Architecture. Implementing RESTful APIs, JWT auth, and domain-driven patterns.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal reveal--delay-1">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <span class="timeline__type timeline__type--training">Training</span>
+              <h3>Full Stack Web Development Trainee</h3>
+              <p class="timeline__org">Route Academy</p>
+              <p>Intensive full-stack training covering both frontend and backend development practices.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal reveal--delay-2">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <span class="timeline__type timeline__type--edu">Education</span>
+              <h3>B.Sc. Computer Science &amp; Pure Mathematics</h3>
+              <p class="timeline__org">Ain Shams University</p>
+              <span class="timeline__grade">🎓 Grade: Good (B equivalent)</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section__eyebrow reveal">04 / What I've Built</p>
+        <h2 class="section__title reveal">Main Projects</h2>
+        <div class="section__divider reveal"></div>
+        <div class="projects__grid" id="projects-app" v-cloak>
+          <article class="project-card reveal" v-for="(project, index) in projects" :key="project.id" :style="{ '--i': index }">
+            <div class="project__image" v-if="project.image">
+              <img :src="project.image" :alt="project.title + ' preview'"
+                :width="project.imageWidth" :height="project.imageHeight" loading="lazy" />
+              <div class="project__image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="project__body">
+              <h3>{{ project.title }}</h3>
+              <p>{{ project.description }}</p>
+              <div class="project__tags">
+                <span class="project__tag" v-for="tag in project.tags" :key="tag">{{ tag }}</span>
+              </div>
+              <div class="project__links">
+                <a :href="project.gitHubLink"
+                  v-if="project.gitHubLink && project.gitHubLink !== '#'"
+                  target="_blank" rel="noopener noreferrer" class="project__link">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a :href="project.liveDemoLink"
+                  v-if="project.liveDemoLink && project.liveDemoLink !== '#'"
+                  target="_blank" rel="noopener noreferrer" class="project__link">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact__container">
+        <p class="section__eyebrow reveal">05 / Let's Work</p>
+        <h2 class="section__title reveal">Contact Me</h2>
+        <div class="section__divider reveal"></div>
+
+        <div class="contact__grid">
+          <aside class="contact-card contact-card--info reveal" aria-label="Contact links">
+            <span class="contact__status">
+              <span class="contact__status-dot" aria-hidden="true"></span>
+              Available for backend roles
+            </span>
+            <h3>Build something reliable together.</h3>
+            <p class="contact__intro">
+              I am open to ASP.NET backend opportunities, API-focused projects, and collaborations around scalable systems.
+            </p>
+
+            <div class="contact-methods">
+              <a class="contact-method" href="mailto:ayahia998@gmail.com">
+                <span class="contact-method__icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                <span><strong>Email</strong><small>ayahia998@gmail.com</small></span>
+              </a>
+              <button class="contact-method" type="button" id="copyEmailBtn" data-email="ayahia998@gmail.com">
+                <span class="contact-method__icon"><i class="fa-solid fa-copy" aria-hidden="true"></i></span>
+                <span><strong>Copy Email</strong><small>Use it anywhere</small></span>
+              </button>
+              <a class="contact-method" href="https://linkedin.com/in/alyaa-yahia" target="_blank" rel="noopener noreferrer">
+                <span class="contact-method__icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+                <span><strong>LinkedIn</strong><small>Professional profile</small></span>
+              </a>
+              <a class="contact-method" href="https://github.com/alyaayahia" target="_blank" rel="noopener noreferrer">
+                <span class="contact-method__icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                <span><strong>GitHub</strong><small>Projects and code</small></span>
+              </a>
+            </div>
+
+            <div class="contact__quick-links">
+              <a href="mailto:ayahia998@gmail.com?subject=Resume%20request%20from%20your%20portfolio">
+                <i class="fa-solid fa-file-lines" aria-hidden="true"></i> Request resume
+              </a>
+              <span>
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Cairo, Egypt
+              </span>
+            </div>
+          </aside>
+
+          <form class="contact-card contact-form reveal" id="contactForm" action="https://formspree.io/f/xkoybwyk" method="POST" novalidate>
+            <div class="contact-form__header">
+              <span class="contact-form__icon" aria-hidden="true">
+                <i class="fa-solid fa-paper-plane"></i>
+              </span>
+              <div>
+                <h3>Send a message</h3>
+                <p>I usually reply as soon as I can.</p>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" required placeholder="Name" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="Email" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell me about the role, project, or idea..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--send">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span>Send Message</span>
+            </button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p class="footer__copy">© <span id="currentYear"></span> Alyaa Yahia Salah &mdash; Cairo, Egypt</p>
+      <nav class="footer__links" aria-label="Footer links">
+        <a href="mailto:ayahia998@gmail.com">ayahia998@gmail.com</a>
+        <a href="https://linkedin.com/in/alyaa-yahia" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/alyaayahia" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
